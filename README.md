@@ -27,27 +27,42 @@ Am highly inspired, working 24/7 building a Revolutionary Software Startup Socie
 </picture>
 
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=mickekofi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="About Michael Ubuntu Appiah: •Software Systems Engineer | •Mobile Apps( Android/iOS/Web/Desktop ) Engineering | •Robotics Systems &amp;amp; Tutoring | · Available For PROJECTS · +233597326320" />
+</picture>
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mickekofi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mickekofi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mickekofi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://github.com/Mickekofi/EyeTubeBot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=0&r=EyeTubeBot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=0&r=EyeTubeBot&mode=dark&v=2026-11-11" width="49%" alt="EyeTubeBot: Product's purpose in the hand of the User will Grant ability to access all internet and Social Media content and files by bypassing all Restrictions &amp; Limits. Not only that, but also we promise a level of Digital Creativity..." /></picture></a> <a href="https://github.com/Mickekofi/pigtune"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=1&r=pigtune&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=1&r=pigtune&mode=dark&v=2026-11-11" width="49%" alt="pigtune: Telegram Image Enhancement &amp; Manipulation Bot" /></picture></a>
+<a href="https://github.com/Mickekofi/Ucam"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=2&r=Ucam&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=2&r=Ucam&mode=dark&v=2026-11-11" width="49%" alt="Ucam: ‎A Full Desktop *College/University Admission Management Software* with an Open Enterprise Grade Architecture Systems Design. ‎" /></picture></a> <a href="https://github.com/Mickekofi/local.fish"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=3&r=local.fish&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mickekofi&i=3&r=local.fish&mode=dark&v=2026-11-11" width="49%" alt="local.fish: ⚗️  Student Internal Regulated Cyber Project [ The Sip Fisher ]" /></picture></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mickekofi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=mickekofi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="Languages: Visual Basic .NET, JavaScript, Dart, HTML, C++, ASP.NET" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=mickekofi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/mickekofi">GitHub</a>
+
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+
+
+
+  <br>
+    
+   <br>
+
+   <br>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mickekofi&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://visitcount.itsvg.in/api?id=mickekofi&icon=0&color=0)]()
-
-  ## 💰 You can help me by Donating
+ ## 💰 You can help me by Donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://skrill.me/rq/Michael/10/USD?key=p5lBFv9nJSOikbGQ_sIeCSN8wAO) 
 
