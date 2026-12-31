@@ -9,7 +9,7 @@
   <p>
     <a href="https://github.com/DenverCoder1/readme-typing-svg">
       <img
-        src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Computer+Electronics;MTN+Bright+Scholarship+%C2%B7+2026;Mobile+App+Development+%C2%B7+Cloud+Computing"
+        src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Computer+Electronics;MTN+Bright+Scholar+%C2%B7+2026;Mobile+App+Development+%C2%B7+Cloud+Computing"
         alt="Michael Appiah: ICT Teacher at Swedru Senior High School, Computer Electronics, MTN Bright Scholarship 2026, Mobile App Development and Cloud Computing"
       />
     </a>
