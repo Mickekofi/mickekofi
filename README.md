@@ -110,7 +110,7 @@ Shell-based controlled environment script built for internal cybersecurity cours
 ---
 
 <!-- ==================== AWARDS & HONORS ==================== -->
-## Awards & Honors
+
 
 ## Awards & Honors
 
@@ -126,10 +126,10 @@ Shell-based controlled environment script built for internal cybersecurity cours
 | Certification | Issued by | Credential |
 | :--- | :--- | :--- |
 | Southern BG Educational Certification | Southern BG | [View Certificate](https://drive.google.com/file/d/1NNhkiCewv86EiXWTmsahhBf6BzWLqTDJ/view?pli=1) |
-| Python 3 Ultimate Course | [Verify Certificate](https://ude.my/UC-fb674213-0e19-4496-bc33-5fbf92854386) |
-| Linux Shell Scripting & VI Editor Mastery Course | [Verify Certificate](https://ude.my/UC-de33927c-e0e6-479b-804a-b88dffb679f5) |
-| Computer Electronics | [Verify Certificate](https://ude.my/UC-da685820-de56-4418-945c-91004ccc154e) |
-| JavaScript Ultimate Guide | [Verify Certificate](https://ude.my/UC-4ed12a70-c656-480f-8e8a-8c4fc9e322f0) |
+| Python 3 Ultimate Course | > | [Verify Certificate](https://ude.my/UC-fb674213-0e19-4496-bc33-5fbf92854386) |
+| Linux Shell Scripting & VI Editor Mastery Course | > | [Verify Certificate](https://ude.my/UC-de33927c-e0e6-479b-804a-b88dffb679f5) |
+| Computer Electronics | > | [Verify Certificate](https://ude.my/UC-da685820-de56-4418-945c-91004ccc154e) |
+| JavaScript Ultimate Guide | > | [Verify Certificate](https://ude.my/UC-4ed12a70-c656-480f-8e8a-8c4fc9e322f0) |
 | Certificate of Appreciation | University of Education, Winneba | [Verify Certificate ](https://drive.google.com/file/d/1qS0qhB7AUyNuZVB_jEdLOL1vYVXCN32C/view?usp=drivesdk) |
 ---
 
