@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="Decorative wave header banner" />
 
   <h1>Michael Appiah</h1>
-  <p><strong>Computing Systems Engineer</strong> · Accra, Ghana</p>
+  <p><strong>Computing Systems Engineer</strong> · Accra, Ghana · <strong>Contact +233597326320</strong></p>
 
   <!-- Animated Typing SVG (visual polish for humans) -->
   <p>
