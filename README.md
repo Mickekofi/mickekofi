@@ -1,17 +1,17 @@
 <div align="center">
-<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<img src="https://gitskins.com" width="100%" alt="" />
 <h1>Michael Ubuntu Appiah</h1>
 <p><b>Computing Systems Engineer &amp; Software Developer</b></p>
-<p><a href="https://www.linkedin.com/in/michael-appiah-9b6919255"><img src="https://demolab.com" alt="ICT Teacher at Swedru Senior High School; Computing Systems and Robotics Engineer; MTN Bright Scholarship Recipient 2026; Mobile, Web, Desktop and Cloud Development" /></a></p>
+<p><a href="https://linkedin.com"><img src="https://demolab.com" alt="ICT Teacher at Swedru Senior High School; Computing Systems and Robotics Engineer; MTN Bright Scholarship Recipient 2026; Mobile, Web, Desktop and Cloud Development" /></a></p>
 <p><img src="https://shields.io" alt="Education: BSc. Information and Communication Technology, University of Education, Winneba" />
-<img src="https://img.shields.io/badge/Location-Accra%2C_Greater_Accra_Region%2C_Ghana-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Accra, Greater Accra Region, Ghana" />
-<img src="https://img.shields.io/badge/Experience-2_roles-6d28d9?style=flat&amp;labelColor=1e1b4b" alt="Experience: 2 roles" /></p>
-<p><a href="https://www.linkedin.com/in/michael-appiah-9b6919255"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&amp;labelColor=1e1b4b" alt="LinkedIn: Connect" /></a>
-<a href="mailto:mickekofi6@gmail.com"><img src="https://img.shields.io/badge/Email-Reach_out-ea4335?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email: Reach out" /></a>
-<a href="https://github.com/Mickekofi"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=Mickekofi&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Mickekofi?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/Mickekofi?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+<img src="https://shields.io" alt="Location: Accra, Greater Accra Region, Ghana" />
+<img src="https://shields.io" alt="Experience: 2 roles" /></p>
+<p><a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn: Connect" /></a>
+<a href="mailto:mickekofi6@gmail.com"><img src="https://shields.io" alt="Email: Reach out" /></a>
+<a href="https://github.com"><img src="https://shields.io" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com" alt="Profile views" />
+<img src="https://shields.io" alt="GitHub followers" />
+<img src="https://shields.io" alt="GitHub stars" /></p>
 </div>
 
 ## About
@@ -45,47 +45,47 @@ I am a Computing Systems Engineer and founder of **Intelligence Ghana**, a softw
 
 ## Featured Projects
 
-### <a href="https://github.com/Mickekofi/EyeTubeBot">EyeTubeBot</a>
+### <a href="https://github.com">EyeTubeBot</a>
 
 All-in-one Telegram bot for social media video/audio downloading, metadata extraction, and AI-powered image processing.
 
 <table>
 <tbody>
 <tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Mickekofi/EyeTubeBot">github.com/Mickekofi/EyeTubeBot</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com">github.com</a></td></tr>
 </tbody>
 </table>
 
-### <a href="https://github.com/Mickekofi/pigtune">pigtune</a>
+### <a href="https://github.com">pigtune</a>
 
 Telegram graphic design and image enhancement bot supporting background removal, artistic filters, resizing, and OCR text extraction.
 
 <table>
 <tbody>
 <tr><td align="left"><b>Stack</b></td><td align="left">Python</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Mickekofi/pigtune">github.com/Mickekofi/pigtune</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com">github.com</a></td></tr>
 </tbody>
 </table>
 
-### <a href="https://github.com/Mickekofi/Ucam">Ucam</a>
+### <a href="https://github.com">Ucam</a>
 
 Full desktop <i>College/University Admission Management Software</i> engineered with an open, enterprise-grade systems architecture.
 
 <table>
 <tbody>
 <tr><td align="left"><b>Stack</b></td><td align="left">Visual Basic .NET</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Mickekofi/Ucam">github.com/Mickekofi/Ucam</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com">github.com</a></td></tr>
 </tbody>
 </table>
 
-### <a href="https://github.com/Mickekofi/local.fish">local.fish</a>
+### <a href="https://github.com">local.fish</a>
 
 Student internal regulated cybersecurity and network research project (<i>The Sip Fisher</i>).
 
 <table>
 <tbody>
 <tr><td align="left"><b>Stack</b></td><td align="left">Shell</td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/Mickekofi/local.fish">github.com/Mickekofi/local.fish</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com">github.com</a></td></tr>
 </tbody>
 </table>
 
@@ -116,7 +116,7 @@ Student internal regulated cybersecurity and network research project (<i>The Si
 
 ### Languages
 
-<p><img src="https://skillicons.dev/icons?i=javascript,dart,cpp,python,cs&theme=dark&perline=12" alt="JavaScript, Dart, C++, Python, C#" /></p>
+<p><img src="https://skillicons.dev" alt="JavaScript, Dart, C++, Python, C#" /></p>
 
 ### Frontend &amp; Frameworks
 
@@ -138,9 +138,9 @@ Student internal regulated cybersecurity and network research project (<i>The Si
 
 ## Contact
 
-<a href="https://github.com/Mickekofi">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/michael-appiah-9b6919255">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org">ORCID</a> &nbsp;·&nbsp; <a href="mailto:mickekofi6@gmail.com">Email</a>
+<a href="https://github.com">GitHub</a> &nbsp;·&nbsp; <a href="https://linkedin.com">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org">ORCID</a> &nbsp;·&nbsp; <a href="mailto:mickekofi6@gmail.com">Email</a>
 
-<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+<img src="https://gitskins.com" width="100%" alt="" />
 
 
 
