@@ -1,45 +1,48 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="Header wave banner" />
+  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="Decorative wave header banner" />
 
   <h1>Michael Appiah</h1>
-  <p><b>Computing Systems Engineer</b></p>
+  <p><strong>Computing Systems Engineer</strong> · Accra, Ghana</p>
 
-  <!-- Typing SVG -->
+  <!-- Animated Typing SVG (visual polish for humans) -->
   <p>
     <a href="https://github.com/DenverCoder1/readme-typing-svg">
       <img
         src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=ICT+Teacher+%40+Swedru+Senior+High+School;Computer+Electronics;MTN+Bright+Scholarship+%C2%B7+2026;Mobile+App+Development+%C2%B7+Cloud+Computing"
-        alt="Typing SVG"
+        alt="Michael Appiah: ICT Teacher at Swedru Senior High School, Computer Electronics, MTN Bright Scholarship 2026, Mobile App Development and Cloud Computing"
       />
     </a>
   </p>
 
+  <!-- Plain-text mirror (guaranteed indexing for Search Engines & LLMs) -->
+  <p><sub>Computer Electronics · MTN Bright Scholar (2026) · Mobile App Development · Cloud Computing</sub></p>
+
   <!-- Profile Info Badges -->
   <p>
-    <img src="https://img.shields.io/badge/Education-BSc_ICT,_University_of_Education,_Winneba-7c3aed?style=flat&labelColor=1e1b4b&logo=googlescholar&logoColor=white" alt="Education" />
-    <img src="https://img.shields.io/badge/Location-Accra,_Greater_Accra_Region,_Ghana-4c1d95?style=flat&labelColor=1e1b4b&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Experience-2_roles-6d28d9?style=flat&labelColor=1e1b4b" alt="Experience" />
+    <img src="https://img.shields.io/badge/Education-BSc_ICT,_University_of_Education,_Winneba-7c3aed?style=flat&labelColor=1e1b4b&logo=googlescholar&logoColor=white" alt="Education: BSc ICT, University of Education, Winneba" />
+    <img src="https://img.shields.io/badge/Location-Accra,_Greater_Accra_Region,_Ghana-4c1d95?style=flat&labelColor=1e1b4b&logo=googlemaps&logoColor=white" alt="Location: Accra, Greater Accra Region, Ghana" />
+    <img src="https://img.shields.io/badge/Experience-2_roles-6d28d9?style=flat&labelColor=1e1b4b" alt="Experience: 2 roles" />
   </p>
 
   <!-- Social Links -->
   <p>
     <a href="https://www.linkedin.com/in/michael-appiah-9b6919255">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&labelColor=1e1b4b" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&labelColor=1e1b4b" alt="LinkedIn: Connect with Michael Appiah" />
     </a>
     <a href="mailto:mickekofi6@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Reach_out-ea4335?style=for-the-badge&labelColor=1e1b4b&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-Reach_out-ea4335?style=for-the-badge&labelColor=1e1b4b&logo=gmail&logoColor=white" alt="Email: mickekofi6@gmail.com" />
     </a>
     <a href="https://github.com/mickekofi">
-      <img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&labelColor=1e1b4b&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&labelColor=1e1b4b&logo=github&logoColor=white" alt="GitHub: Follow @mickekofi" />
     </a>
   </p>
 
   <!-- GitHub Stats Badges -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=mickekofi&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=mickekofi&label=Profile%20views&color=7c3aed&style=flat" alt="GitHub profile views counter" />
     <img src="https://img.shields.io/github/followers/mickekofi?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-    <img src="https://img.shields.io/github/stars/mickekofi?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" />
+    <img src="https://img.shields.io/github/stars/mickekofi?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub total stars" />
   </p>
 </div>
 
@@ -48,7 +51,7 @@
 <!-- ==================== ABOUT ==================== -->
 ## About
 
-I am highly inspired and working 24/7 to build a revolutionary software startup society where we invent the next problem-solving ideas. I envision a future where we uncover the hidden and unknown potential of technology and its implications across every area of our world—ranging from poverty, culture, and healthcare to education, industry, and disaster response. My mission is to be a part of this journey toward exploring and revealing what technology can truly achieve.
+**Michael Appiah** (`@mickekofi`) is a Computing Systems Engineer based in Accra, Ghana, building software across mobile, web, desktop, cloud, and robotics. Focused on practical engineering systems for education, institutional management, automation, and digital tools.
 
 | Category | Details |
 | :--- | :--- |
@@ -57,19 +60,19 @@ I am highly inspired and working 24/7 to build a revolutionary software startup 
 | **Education** | B.Sc. in Information & Communication Technology, University of Education, Winneba |
 | **Based in** | Accra, Greater Accra Region, Ghana |
 | **Core Stack** | Mobile Application Development · Cloud Computing · Android · iOS · Web · Desktop |
-| **On GitHub** | 17 repositories · 31 stars · 116 contributions this year |
+| **On GitHub** | 17 repositories · 31 stars · 116 contributions (last year) |
 
 ---
 
 <!-- ==================== EXPERIENCE ==================== -->
 ## Experience
 
-### Information Communication Technology Teacher · Swedru Senior High School
-<sub>September 2026 – December 2026</sub>
+### Information Communication Technology Teacher — Swedru Senior High School
+**September 2026 – December 2026**
 
-### Open Source · Intelligent Ghana
-<sub>January 2024 – December 2025</sub>
-- Working toward a future where the world realizes the hidden potential of technology in addressing critical global challenges across poverty, healthcare, education, and industry.
+### Open Source — Intelligent Ghana
+**January 2024 – December 2025**
+- Built and contributed to open-source software initiatives targeting education, healthcare, and community infrastructure challenges.
 
 ---
 
@@ -77,42 +80,46 @@ I am highly inspired and working 24/7 to build a revolutionary software startup 
 ## Featured Projects
 
 ### [EyeTubeBot](https://github.com/Mickekofi/EyeTubeBot)
-Designed to give users the ability to access internet and social media content and files while bypassing restrictions and limits, alongside creative digital tools.
+Python-based automation bot for fetching, processing, and delivering web and social media files with automated formatting tools.
 
 | Stack | Stars | Repository |
 | :--- | :---: | :--- |
-| Python | 15 | [View on GitHub](https://github.com/Mickekofi/EyeTubeBot) |
+| Python | 15 | [github.com/Mickekofi/EyeTubeBot](https://github.com/Mickekofi/EyeTubeBot) |
 
 ### [pigtune](https://github.com/Mickekofi/pigtune)
-Telegram Image Enhancement & Manipulation Bot.
+Telegram bot for automated image enhancement, resizing, and manipulation directly in chat workflows.
 
 | Stack | Stars | Repository |
 | :--- | :---: | :--- |
-| Python | 6 | [View on GitHub](https://github.com/Mickekofi/pigtune) |
+| Python | 6 | [github.com/Mickekofi/pigtune](https://github.com/Mickekofi/pigtune) |
 
 ### [Ucam](https://github.com/Mickekofi/Ucam)
-A full desktop *College/University Admission Management Software* built with an open, enterprise-grade architecture and systems design.
+Desktop college/university admission management system built with modular architecture for tracking applicants, quotas, and institutional records.
 
 | Stack | Stars | Repository |
 | :--- | :---: | :--- |
-| Visual Basic .NET | 5 | [View on GitHub](https://github.com/Mickekofi/Ucam) |
+| Visual Basic .NET | 5 | [github.com/Mickekofi/Ucam](https://github.com/Mickekofi/Ucam) |
 
 ### [local.fish](https://github.com/Mickekofi/local.fish)
-Student Internal Regulated Cyber Project [The Sip Fisher].
+Shell-based controlled environment script built for internal cybersecurity coursework and lab testing (*The Sip Fisher*).
 
 | Stack | Stars | Repository |
 | :--- | :---: | :--- |
-| Shell | 2 | [View on GitHub](https://github.com/Mickekofi/local.fish) |
+| Shell | 2 | [github.com/Mickekofi/local.fish](https://github.com/Mickekofi/local.fish) |
 
 ---
 
-<!-- ==================== ACHIEVEMENTS & CERTIFICATIONS ==================== -->
-## Achievements
+<!-- ==================== AWARDS & HONORS ==================== -->
+## Awards & Honors
 
-| Recognition | Details |
-| :--- | :--- |
-| **MTN Bright Scholarship** | 2026 |
+| Award / Honor | Issued by | Year / Details |
+| :--- | :--- | :--- |
+| **MTN Bright Scholarship** | MTN Ghana Foundation | 2026 |
+| **United Nations Academic Impact Millennium Fellowship** | Millennium Campus Network | Fellow |
 
+---
+
+<!-- ==================== CERTIFICATIONS ==================== -->
 ## Certifications
 
 | Certification | Issued by |
@@ -120,7 +127,6 @@ Student Internal Regulated Cyber Project [The Sip Fisher].
 | Computer Electronics | Udemy |
 | JavaScript Ultimate Guide | Udemy |
 | Python 3 Ultimate Course | Udemy |
-| United Nations Academic Impact Millennium Fellowship | Millennium Campus Network |
 | Certificate of Appreciation | University of Education, Winneba |
 
 ---
@@ -133,54 +139,59 @@ Student Internal Regulated Cyber Project [The Sip Fisher].
   <img src="https://skillicons.dev/icons?i=javascript,dart,cpp,python,cs&theme=dark&perline=12" alt="JavaScript, Dart, C++, Python, C#" />
 </p>
 
-### Frontend
+- **Primary Languages:** JavaScript, Dart, C++, Python, C#, Visual Basic .NET
+
+### Frontend & Platforms
 <p>
   <img src="https://skillicons.dev/icons?i=html&theme=dark&perline=12" alt="HTML" />
 </p>
 
-### Also Experienced In
-<kbd>Mobile Application Development</kbd> <kbd>Cloud Computing</kbd> <kbd>Android</kbd> <kbd>iOS</kbd> <kbd>Web</kbd> <kbd>Desktop</kbd> <kbd>Mobile Engineering</kbd> <kbd>Robotics Systems</kbd> <kbd>Visual Basic .NET</kbd> <kbd>ASP.NET</kbd>
+- **Domains & Frameworks:** Mobile Application Development, Cloud Computing, Android, iOS, Web, Desktop, Mobile Engineering, Robotics Systems, ASP.NET, HTML
 
 ---
 
 <!-- ==================== EDUCATION ==================== -->
 ## Education
 
-- **Bachelor of Science, Information & Communication Technology** — University of Education, Winneba <sub>(January 2023 – January 2027)</sub>
-- **General Arts** — Mfantsipim School <sub>(September 2019 – September 2022)</sub>
+- **Bachelor of Science, Information & Communication Technology** — University of Education, Winneba *(January 2023 – January 2027)*
+- **General Arts** — Mfantsipim School *(September 2019 – September 2022)*
 
 ---
 
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 ## GitHub Activity
 
-| Contributions (last year) | Current streak | Longest streak | Stars | Repositories |
-| :---: | :---: | :---: | :---: | :---: |
-| 116 | 0 days | 3 days | 31 | 17 |
+| Contributions (last year) | Stars | Repositories |
+| :---: | :---: | :---: |
+| 116 | 31 | 17 |
 
-<sub>**Top languages:** Visual Basic .NET (36%) · JavaScript (21%) · Dart (21%) · HTML (5%) · C++ (4%)</sub>
+- **Top languages:** Visual Basic .NET (36%) · JavaScript (21%) · Dart (21%) · HTML (5%) · C++ (4%)
 
 ---
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ==================== RANDOM DEV QUOTE ==================== -->
+### ✍️ Random Dev Quote
+
 <div align="center">
-  <p>
-    <a href="https://github.com/mickekofi">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/michael-appiah-9b6919255">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="mailto:mickekofi6@gmail.com">Email</a>
-  </p>
-
-  <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="Footer wave banner" />
-
-  <sub>Résumé README · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote" />
 </div>
 
+---
 
+<!-- ==================== SUPPORT & CONTACT ==================== -->
+## Support
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+If you find my work useful, you can support it here:
 
+[![Support via Skrill](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://skrill.me/rq/Michael/10/USD?key=p5lBFv9nJSOikbGQ_sIeCSN8wAO)
 
- ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://skrill.me/rq/Michael/10/USD?key=p5lBFv9nJSOikbGQ_sIeCSN8wAO) 
+## Contact
 
+- **GitHub:** [github.com/mickekofi](https://github.com/mickekofi)
+- **LinkedIn:** [linkedin.com/in/michael-appiah-9b6919255](https://www.linkedin.com/in/michael-appiah-9b6919255)
+- **Email:** [mickekofi6@gmail.com](mailto:mickekofi6@gmail.com)
+
+<div align="center">
+  <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="Decorative wave footer banner" />
+  <sub>Résumé README · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</div>
