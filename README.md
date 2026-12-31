@@ -9,7 +9,7 @@
   <p>
     <a href="https://github.com/DenverCoder1/readme-typing-svg">
       <img
-        src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Computer+Electronics;MTN+Bright+Scholar+%C2%B7+2026;Mobile+App+Development+%C2%B7+Cloud+Computing;United+Nations+Acadamic+Impact+Millenium+Campus+Network+Alumini"
+        src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Computer+Electronics;MTN+Bright+Scholar+%C2%B7+2026;Mobile+App+Development+%C2%B7+Cloud+Computing;Millenium+Campus+Network+Alumini"
         alt="Michael Appiah: ICT Teacher at Swedru Senior High School, Computer Electronics, MTN Bright Scholarship 2026, United Nations Acadamic Impact Millenium Campus Network Alumini, Mobile App Development and Cloud Computing"
       />
     </a>
@@ -56,7 +56,7 @@
 | Category | Details |
 | :--- | :--- |
 | **Role** | Computing Systems Engineer |
-| **Experience** | ICT Teacher at Swedru Senior High School · 2 roles |
+| **Experience** | ICT at Swedru Senior High School · Building Intelligence Ghana ·2 roles |
 | **Education** | B.Sc. in Information & Communication Technology, University of Education, Winneba |
 | **Based in** | Accra, Greater Accra Region, Ghana |
 | **Core Stack** | Mobile Application Development · Cloud Computing · Android · iOS · Web · Desktop |
@@ -67,12 +67,12 @@
 <!-- ==================== EXPERIENCE ==================== -->
 ## Experience
 
-### Information Communication Technology Teacher — Swedru Senior High School
+### Information Communication Technology — Swedru Senior High School
 **September 2026 – December 2026**
 
 ### Open Source — Intelligent Ghana
 **January 2024 – December 2025**
-- Built and contributed to open-source software initiatives targeting education, healthcare, and community infrastructure challenges.
+- Built and contributed to open-source software initiatives targeting education, and community infrastructure challenges.
 
 ---
 
@@ -112,23 +112,25 @@ Shell-based controlled environment script built for internal cybersecurity cours
 <!-- ==================== AWARDS & HONORS ==================== -->
 ## Awards & Honors
 
-| Award / Honor | Issued by | Year / Details |
-| :--- | :--- | :--- |
-| **MTN Bright Scholarship** | MTN Ghana Foundation | 2026 |
-| **United Nations Academic Impact Millennium Fellowship** | Millennium Campus Network | Fellow |
+## Awards & Honors
 
+| Award / Honor | Issued by | Year / Details | Credential |
+| :--- | :--- | :--- | :--- |
+| **MTN Bright Scholarship** | MTN Ghana Foundation | 2026 | [View](https://drive.google.com/file/d/176L5UW__530VS7SLzsm2PRCoFWfLDyx_/view?usp=drivesdk) |
+| **United Nations Academic Impact Millennium Fellowship** | Millennium Campus Network | Fellow | — |
 ---
 
 <!-- ==================== CERTIFICATIONS ==================== -->
 ## Certifications
 
-| Certification | Issued by |
-| :--- | :--- |
-| Computer Electronics | Udemy |
-| JavaScript Ultimate Guide | Udemy |
-| Python 3 Ultimate Course | Udemy |
-| Certificate of Appreciation | University of Education, Winneba |
-
+| Certification | Issued by | Credential |
+| :--- | :--- | :--- |
+| Southern BG Educational Certification | Southern BG | [View Certificate](https://drive.google.com/file/d/1NNhkiCewv86EiXWTmsahhBf6BzWLqTDJ/view?pli=1) |
+| Python 3 Ultimate Course | [Verify Certificate](https://ude.my/UC-fb674213-0e19-4496-bc33-5fbf92854386) |
+| Linux Shell Scripting & VI Editor Mastery Course | [Verify Certificate](https://ude.my/UC-de33927c-e0e6-479b-804a-b88dffb679f5) |
+| Computer Electronics | [Verify Certificate](https://ude.my/UC-da685820-de56-4418-945c-91004ccc154e) |
+| JavaScript Ultimate Guide | [Verify Certificate](https://ude.my/UC-4ed12a70-c656-480f-8e8a-8c4fc9e322f0) |
+| Certificate of Appreciation | University of Education, Winneba | [Verify Certificate ](https://drive.google.com/file/d/1qS0qhB7AUyNuZVB_jEdLOL1vYVXCN32C/view?usp=drivesdk) |
 ---
 
 <!-- ==================== SKILLS ==================== -->
