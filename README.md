@@ -49,27 +49,51 @@ Am highly inspired, working 24/7 building a Revolutionary Software Startup Socie
 <br> 
 <br>
 
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=mickekofi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="Languages: Visual Basic .NET, JavaScript, Dart, HTML, C++, ASP.NET" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mickekofi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118510931%3Fu%3D742f3005d479b47858ae9d79671e309c9c9cb19a%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mickekofi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118510931%3Fu%3D742f3005d479b47858ae9d79671e309c9c9cb19a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Michael Ubuntu Appiah technology stack" />
 </picture>
+</p>
 
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Visual Basic .NET</strong><br /><sub>36% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=mickekofi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mickekofi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118510931%3Fu%3D742f3005d479b47858ae9d79671e309c9c9cb19a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mickekofi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118510931%3Fu%3D742f3005d479b47858ae9d79671e309c9c9cb19a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Michael Ubuntu Appiah contribution activity" />
 </picture>
+</p>
 
-<a href="https://github.com/mickekofi">GitHub</a>
+<hr />
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/mickekofi">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Michael Ubuntu Appiah · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
 
 
 
   <br>
-    
-   <br>
-
-   <br>
+  <br>
+  <br>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
