@@ -182,7 +182,7 @@ Shell-based controlled environment script built for internal cybersecurity cours
 ## Education
 
 - **Bachelor of Science, Information & Communication Technology** — University of Education, Winneba *(January 2023 – January 2027)*
-- **General Arts** — Mfantsipim School *(September 2019 – September 2022)*
+- Mfantsipim School *(September 2019 – September 2022)*
 
 ---
 
@@ -193,7 +193,8 @@ Shell-based controlled environment script built for internal cybersecurity cours
 | :---: | :---: | :---: |
 | 116 | 31 | 17 |
 
-- **Top languages:** Visual Basic .NET (36%) · JavaScript (21%) · Dart (21%) · HTML (5%) · C++ (4%)
+
+
 
 ---
 
