@@ -88,14 +88,17 @@
   <img src="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=dark&v=2027-01-01" width="100%" alt="Michael Appiah's repositories as a metro map, one line per language" />
 </picture>
 
-
-
 <br>
 <br>
 <br>
 
 ### [CampusRun](https://github.com/mickekofi/CampusRun)
 Full-stack smart campus e-bike mobility platform built for the University of Education, Winneba (UEW), featuring Mobile Money wallet transactions, QR-code bike unlocking, and geofenced campus station mapping.
+
+| Stack | Stars | Repository |
+| :--- | :---: | :--- |
+| Dart (Flutter) · Node.js · MySQL | 4 | [github.com/mickekofi/CampusRun](https://github.com/mickekofi/CampusRun) |
+
 
 | Stack | Architecture / Highlights | Repository / Status |
 | :--- | :--- | :--- |
