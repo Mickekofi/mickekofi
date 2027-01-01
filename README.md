@@ -81,15 +81,27 @@
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
+<!-- ==================== REPOSITORY MAP ==================== -->
+## Repository Map
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="Michael Appiah's repositories as a metro map, one line per language" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="Michael Appiah's GitHub repositories visualized as a metro map, organized by programming language" />
 </picture>
 
 
+
 <br>
 <br>
 <br>
+
+### [CampusRun](https://github.com/mickekofi/CampusRun)
+Full-stack smart campus e-bike mobility platform built for the University of Education, Winneba (UEW), featuring Mobile Money wallet transactions, QR-code bike unlocking, and geofenced campus station mapping.
+
+| Stack | Architecture / Highlights | Repository / Status |
+| :--- | :--- | :--- |
+| Flutter · Node.js · MySQL | ACID-compliant wallet ledger, QR unlock, geofencing | [github.com/mickekofi/CampusRun](https://github.com/mickekofi/CampusRun) *(or Private / Thesis Project)* |
+
 
 ### [EyeTubeBot](https://github.com/Mickekofi/EyeTubeBot)
 Python-based automation bot for fetching, processing, and delivering web and social media files with automated formatting tools.
