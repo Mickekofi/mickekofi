@@ -160,26 +160,18 @@ Shell-based controlled environment script built for internal cybersecurity cours
 ---
 
 <!-- ==================== SKILLS ==================== -->
+<!-- ==================== SKILLS ==================== -->
 ## Skills
 
-### Languages
+### Core Languages & Runtime
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,dart,cpp,python,cs&theme=dark&perline=12" alt="JavaScript, Dart, C++, Python, C#" />
+  <img src="https://skillicons.dev/icons?i=javascript,dart,cpp,python,cs,nodejs,sql&theme=dark&perline=12" alt="JavaScript, Dart, C++, Python, C#, Node.js, MySQL" />
 </p>
 
-- **Primary Languages:** JavaScript, Dart, C++, Python, C#, Visual Basic .NET
+- **Languages:** JavaScript, Dart, C++, Python, C#, Visual Basic .NET, HTML/CSS
+- **Backend, Mobile & Data:** Node.js, Flutter, ASP.NET, MySQL, PostgreSQL, SQLite
+- **Tooling & Focus:** Git, VS Code, Linux/Shell, Mobile App Development, Cloud Computing, Robotics Systems
 
-### Frontend & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=html&theme=dark&perline=12" alt="HTML" />
-</p>
-
-- **Domains & Frameworks:** Mobile Application Development, Cloud Computing, Android, iOS, Web, Desktop, Mobile Engineering, Robotics Systems, ASP.NET, HTML
-
----
-
-
-## 🛠️ Languages & Tools
 
 > ## Programming Languages
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
@@ -199,7 +191,9 @@ Shell-based controlled environment script built for internal cybersecurity cours
 > ## Tools
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
+- **Domains & Frameworks:** Mobile Application Development, Cloud Computing, Android, iOS, Web, Desktop, Mobile Engineering, Robotics Systems, ASP.NET, HTML
 
+---
 
 <!-- ==================== EDUCATION ==================== -->
 ## Education
