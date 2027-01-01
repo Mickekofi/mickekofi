@@ -79,6 +79,17 @@
 <!-- ==================== FEATURED PROJECTS ==================== -->
 ## Featured Projects
 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=mickekofi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="About Michael Appiah: Computing Systems Engineer" />
+</picture>
+
+<br>
+<br>
+<br>
+
 ### [EyeTubeBot](https://github.com/Mickekofi/EyeTubeBot)
 Python-based automation bot for fetching, processing, and delivering web and social media files with automated formatting tools.
 
