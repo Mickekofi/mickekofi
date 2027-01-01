@@ -82,11 +82,10 @@
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <!-- ==================== REPOSITORY MAP ==================== -->
-## Repository Map
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=dark&v=2026-11-11" width="100%" alt="Michael Appiah's GitHub repositories visualized as a metro map, organized by programming language" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=light&v=2027-01-01" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=mickekofi&mode=dark&v=2027-01-01" width="100%" alt="Michael Appiah's repositories as a metro map, one line per language" />
 </picture>
 
 
